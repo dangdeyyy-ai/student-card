@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <div class="form">
+            <div class="title">Nhập thông tin</div>
+            <input type="text" id="nameInput" placeholder="họ và tên" required>
+            <input type="text" id="idInput" placeholder="MSSV" required>
+            <button onclick="confirm()">Xác nhận</button>
+        </div>
+        <div class="card">
+            <div class="title">Thẻ sinh viên</div>
+            <div class="content">
+                <div class="box"><span class="bold">họ và tên:</span> <span id="nameCard"></span></div>
+                <div class="box"><span class="bold">MSSV:</span> <span id="idCard"></span></div>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
